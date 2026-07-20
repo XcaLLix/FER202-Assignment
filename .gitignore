@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+docx_images
+doc_structure_with_images.txt
+docx_extracted.txt
+docx_structured.txt
+img_locations.txt
+paragraph_image_map.txt
